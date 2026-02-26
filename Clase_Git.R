@@ -8,6 +8,10 @@ y <- rnorm (10000)
 pdf("boxplot_y.pdf")
 boxplot(y, col = "pink", main = "boxplot y")
 
+z <- rnorm (10000)
+pdf("boxplot_z.pdf")
+boxplot(z, col = "brown3", main = "boxplot z")
+
 usethis::use_git()
 usethis::create_github_token
 gitcreds::gitcreds_set()
