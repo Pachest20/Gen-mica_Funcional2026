@@ -25,4 +25,8 @@ usethis::use_github()
 usethis::gh_token_help()
 usethis::create_github_token()
 usethis::gh_token_help()
-usethis::
+
+usethis::git_sitrep()
+gitcreds::gitcreds_set()
+
+Sys.which("git")
