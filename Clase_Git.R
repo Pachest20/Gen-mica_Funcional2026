@@ -21,3 +21,8 @@ usethis::use_git_config(
   user.email = "mpacheco43@alumnos.uaq.mx"
 )
 
+usethis::use_github()
+usethis::gh_token_help()
+usethis::create_github_token()
+usethis::gh_token_help()
+usethis::
